@@ -32,6 +32,7 @@ User-agent: BaiduSpider
 User-agent: BLEXBot
 User-agent: Brandwatch
 User-agent: Brightbot
+User-agent: BuscadorMidiasBot
 User-agent: Bytespider
 User-agent: carbon-umbrella-bot
 User-agent: CCBot
